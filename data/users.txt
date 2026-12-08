@@ -1,0 +1,9 @@
+ADMIN|U001|admin|admin123|Puan Faridah Admin
+OWNER|U002|kakros|owner123|Rosnah binti Ismail|S001
+OWNER|U003|ahmad|owner123|Ahmad Kamal bin Yusof|S002
+OWNER|U004|meiling|owner123|Tan Mei Ling|S003
+STUDENT|U005|aiman|pass123|Muhammad Aiman bin Razak|25001234
+STUDENT|U006|siti|pass123|Siti Nurhaliza binti Omar|25001567
+STUDENT|U007|weijie|pass123|Lim Wei Jie|25002089
+STUDENT|U008|priya|pass123|Priya a/p Subramaniam|25002311
+STUDENT|U009|hafiz|pass123|Hafiz bin Abdullah|25002745

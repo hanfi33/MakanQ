@@ -1,0 +1,21 @@
+M001|S001|Nasi Lemak Biasa|Rice|3.50|1|12|true
+M002|S001|Nasi Lemak Ayam Goreng|Rice|8.50|0|8|true
+M003|S001|Nasi Lemak Rendang|Rice|9.00|5|8|true
+M004|S001|Telur Mata (add-on)|Side|1.50|5|8|true
+M005|S001|Sambal Sotong (add-on)|Side|4.00|4|6|true
+M006|S001|Teh O Ais|Drink|2.00|4|10|true
+M007|S001|Kopi O Panas|Drink|2.20|4|8|true
+M008|S002|Roti Canai|Bread|1.50|6|15|true
+M009|S002|Roti Telur|Bread|2.50|4|10|true
+M010|S002|Maggi Goreng|Noodle|6.50|4|8|true
+M011|S002|Nasi Goreng Kampung|Rice|7.50|4|8|true
+M012|S002|Mee Goreng Mamak|Noodle|7.00|6|8|true
+M013|S002|Teh Tarik|Drink|2.50|5|15|true
+M014|S002|Milo Ais|Drink|3.00|5|10|true
+M015|S003|Kuih Lapis|Kuih|1.50|10|12|true
+M016|S003|Karipap Pusing|Kuih|1.80|5|12|true
+M017|S003|Onde-Onde|Kuih|2.00|9|10|true
+M018|S003|Seri Muka|Kuih|2.20|2|8|true
+M019|S003|Air Bandung|Drink|3.00|2|8|true
+M020|S003|Lemon Tea Ais|Drink|2.80|7|8|true
+M021|S003|Cendol|Dessert|4.50|2|8|true

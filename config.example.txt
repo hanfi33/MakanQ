@@ -1,0 +1,12 @@
+# MakanQ settings. Copy this file to config.txt and fill in your key.
+# config.txt is listed in .gitignore so the real key never goes to GitHub.
+
+# Your ILMU API key from https://console.ilmu.ai (starts with sk-)
+ILMU_API_KEY=PASTE_YOUR_ILMU_KEY_HERE
+
+# Optional: model and endpoint (defaults shown)
+ILMU_MODEL=ilmu-mini-v3.3
+ILMU_BASE_URL=https://api.ilmu.ai/v1
+
+# Optional: pretend it is this time today, so stalls are open during a night-time demo
+# DEMO_TIME=12:30
