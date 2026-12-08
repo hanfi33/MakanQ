@@ -1,0 +1,15 @@
+# Real API key lives here - never commit it
+config.txt
+
+# Files the app creates while running
+ai_log.txt
+reports/
+test_data/
+
+# Build output
+target/
+out/
+bin/
+build/
+nbproject/private/
+*.class
