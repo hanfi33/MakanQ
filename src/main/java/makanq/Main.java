@@ -18,6 +18,8 @@ import makanq.ui.InputHelper;
 public class Main {
 
     public static void main(String[] args) {
+        // Always write and read numbers as 3.50, even on computers set to use a decimal comma
+        java.util.Locale.setDefault(java.util.Locale.US);
         AppContext app = new AppContext();
         for (int i = 0; i < app.getStore().getWarningCount(); i++) {
             System.out.println("[DATA] " + app.getStore().getWarning(i));
