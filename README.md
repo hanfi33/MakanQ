@@ -1,8 +1,12 @@
-![MakanQ banner](MakanQ_Banner.png)
-
 # MakanQ – Campus Food-Stall Ordering System (Track 5: Business & Productivity)
 
 Students pre-order from campus food stalls and collect their food with a queue number. Stall owners manage menus, stock, orders and promotions. An AI feature reads 14 days of sales data and suggests promotions, especially closing-time discounts that cut food waste (SDG 12).
+
+> **For judges, start here**
+> * 📄 **Project report:** [MakanQ_Project_Report.pdf](MakanQ_Project_Report.pdf)
+> * 🎬 **Demo video:** https://www.youtube.com/watch?v=z0c_RAKUQO8
+> * ▶️ **Run it:** open the folder in NetBeans and press Run, or double-click `run.bat` (see [How to run](#1-how-to-run)). The ILMU AI key is already set in `config.txt`.
+> * 🔑 **Demo logins:** admin / `admin123` · stall owner kakros / `owner123` · student aiman / `pass123`
 
 * **Backend:** plain Java 17+ (no frameworks, no external libraries)
 * **Frontend:** Java Swing GUI, plus a Scanner text menu that uses the same backend
@@ -13,7 +17,7 @@ Students pre-order from campus food stalls and collect their food with a queue n
 WIX1002 Fundamentals of Programming, Universiti Malaya · FOP Hackathon 2026
 
 * **Demo video:** https://www.youtube.com/watch?v=z0c_RAKUQO8
-* **Project report:** [`MakanQ_Project_Report.pdf`](MakanQ_Project_Report.pdf) (Word version: [`MakanQ_Project_Report.docx`](MakanQ_Project_Report.docx))
+* **Project report:** [`MakanQ_Project_Report.pdf`](MakanQ_Project_Report.pdf)
 
 ### Members and contributions
 
