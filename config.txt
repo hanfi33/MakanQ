@@ -1,7 +1,7 @@
 # MakanQ settings - included for hackathon judging so the ILMU AI works out of the box.
 # This key is shared for the judging period only and will be revoked afterwards.
 
-ILMU_API_KEY=sk-1067a19cad37e3582d900a0db6fbd1bba77a6bffe33c815f
+ILMU_API_KEY=sk-7b2dc22a6136b7e3b9fd8ba2618147d3d1f6ad686b6e475c
 ILMU_MODEL=ilmu-mini-v3.3
 ILMU_BASE_URL=https://api.ilmu.ai/v1
 
