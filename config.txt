@@ -1,0 +1,10 @@
+# MakanQ settings - included for hackathon judging so the ILMU AI works out of the box.
+# This key is shared for the judging period only and will be revoked afterwards.
+
+ILMU_API_KEY=sk-1067a19cad37e3582d900a0db6fbd1bba77a6bffe33c815f
+ILMU_MODEL=ilmu-mini-v3.3
+ILMU_BASE_URL=https://api.ilmu.ai/v1
+
+# Optional: pretend it is this time today so stalls are open during a night demo.
+# Remove the # to turn it on.
+# DEMO_TIME=12:30
