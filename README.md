@@ -1,3 +1,5 @@
+![MakanQ banner](MakanQ_Banner.png)
+
 # MakanQ – Campus Food-Stall Ordering System (Track 5: Business & Productivity)
 
 Students pre-order from campus food stalls and collect their food with a queue number. Stall owners manage menus, stock, orders and promotions. An AI feature reads 14 days of sales data and suggests promotions, especially closing-time discounts that cut food waste (SDG 12).
@@ -10,12 +12,17 @@ Students pre-order from campus food stalls and collect their food with a queue n
 ## Team Arduino Uno
 WIX1002 Fundamentals of Programming, Universiti Malaya · FOP Hackathon 2026
 
-| Name | Matric no. | Role |
-|---|---|---|
-| Satria Ali Hanafi | 26052462 | Introduction, GUI, closing |
-| Muhamad Ghausul Afzal bin Asan Mohamed | 26005015 | Student side, model classes, file storage |
-| Xiao Chuyang | 25007511 | Admin side, business rules, exceptions |
-| Ye Mianjie | 25007456 | Stall-owner side, AI integration |
+* **Demo video:** https://www.youtube.com/watch?v=z0c_RAKUQO8
+* **Project report:** [`MakanQ_Project_Report.pdf`](MakanQ_Project_Report.pdf) (Word version: [`MakanQ_Project_Report.docx`](MakanQ_Project_Report.docx))
+
+### Members and contributions
+
+| Name | Matric no. | Role | Contribution |
+|---|---|---|---|
+| Muhamad Ghausul Afzal bin Asan Mohamed | 26005015 | Leader | Coordinated the team and the submission; designed the project banner; tested the application; presented the student-side demo and explained the model classes, inheritance, arrays and file storage in the video |
+| Satria Ali Hanafi | 26052462 | Member | Led the development of the application, including the Java backend (model classes, DataStore, services and business rules), the Swing GUI and user interface, and the AI integration; set up the GitHub repository; prepared the report; presented the video introduction, GUI code walkthrough and closing |
+| Xiao Chuyang | 25007511 | Member | Tested the application; edited the demo video (with Ye Mianjie); presented the admin-side demo and explained the business rules and custom exceptions in the video |
+| Ye Mianjie | 25007456 | Member | Tested the application; edited the demo video (with Xiao Chuyang); presented the stall-owner demo and explained the AI feature in the video |
 
 ---
 
