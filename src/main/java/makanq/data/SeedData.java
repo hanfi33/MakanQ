@@ -56,6 +56,8 @@ public class SeedData {
      * Resets the data folder to the demo data and prints the logins.
      */
     public static void main(String[] args) {
+        // Always write and read numbers as 3.50, even on computers set to use a decimal comma
+        java.util.Locale.setDefault(java.util.Locale.US);
         DataStore store = new DataStore();
         seed(store, LocalDateTime.now());
         store.saveAll();
